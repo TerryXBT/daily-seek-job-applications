@@ -1,0 +1,4 @@
+date,job_title,company,location,track,status,seek_url,notes
+2026-03-29,Data Analyst,Example Co,Melbourne,Data,Submitted,https://www.seek.com.au/job/example-1,
+2026-03-29,Business Analyst,Insight Works,Melbourne,Data,Review First,https://www.seek.com.au/job/example-2,External ATS
+2026-03-29,Project Coordinator,Team Ops,Melbourne,PM,Skipped,https://www.seek.com.au/job/example-3,Selection criteria required

@@ -1,0 +1,14 @@
+Dear Hiring Manager,
+
+I am applying for the [Job Title] role at [Company Name]. I am looking for an opportunity where I can use data to support clearer decisions, better reporting, and stronger day-to-day business outcomes.
+
+My background combines analytical training with practical reporting and coordination experience. I have worked with SQL, Python, Excel, Power BI, Tableau, data cleaning, and reporting workflows. I enjoy turning messy information into structured outputs that people can actually use.
+
+What appeals to me about this role is [specific reason about company, team, or industry]. I am especially interested in positions where analysis is closely connected to real business needs, whether that means improving reporting, identifying trends, supporting planning, or helping teams make better decisions.
+
+I currently hold [Visa Status] and [Work Rights Statement].
+
+Thank you for considering my application. I would welcome the opportunity to discuss my application further.
+
+Yours sincerely,
+[Full Name]
