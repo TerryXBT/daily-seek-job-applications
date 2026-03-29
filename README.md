@@ -1,111 +1,94 @@
 # daily-seek-job-applications
 
-English | [简体中文](README.zh-CN.md)
+简体中文 | [English](README.en.md)
 
-Help early-career job seekers save time on repetitive SEEK applications with a rule-based AI workflow template.
+帮助应届生和早期求职者，用规则化 AI 工作流节省 SEEK 重复投递时间。
 
-A rule-based SEEK job application workflow template for AI agents such as Claude Code, OpenAI-based agents, or similar browser automation setups.
+这是一个面向 AI Agent 的 SEEK 求职自动化工作流模板，适用于 Claude Code、基于 OpenAI 的 Agent，或其他具备浏览器自动化能力的工具。
 
-This repository turns a personal SEEK application process into a reusable open-source template. It focuses on clear rules, controlled submission, local logging, and optional Notion sync instead of opaque "apply everywhere" behavior.
+这个项目的定位很直接：
 
-The most practical framing is simple: this is a tool that can help early-career job seekers save time on repetitive application work.
+- 先把 SEEK 做扎实
+- 重点解决重复投递劳动
+- 用清晰规则控制行为，而不是做黑箱式“自动海投”
 
-The core rule is simple:
+## 3 分钟开始
 
-**If a role passes the filter tree, apply. If it requires too much manual work or leaves too much ambiguity, send it to review first.**
+如果你只是想知道怎么用，按这个顺序就够了：
 
-## Why This Exists
+1. clone 或下载这个仓库
+2. 做一份你自己的私有副本
+3. 把模板里的占位符换成你的真实信息
+4. 检查 SEEK 里的简历名称是否和模板一致
+5. 修改问答模板和 cover letter，让它们符合你的真实情况
+6. 如果需要 Notion，同步前先按 [docs/notion-schema.md](docs/notion-schema.md) 配好字段
+7. 用 Claude Code、OpenAI Agent 或其他类似工具，在你的本地私有目录里运行
+8. 真正提交前，先做一次不提交的演练
 
-Manual job applications have a lot of repetitive steps:
+## 它适合谁
 
-- searching the same job board every day
-- checking the same eligibility conditions
-- choosing the right resume
-- answering the same employer questions
-- keeping records of what was submitted
+- 想减少重复投递劳动的应届生和早期求职者
+- 想尝试 AI 辅助求职工作流的人
+- 正在使用 Claude Code、OpenAI Agent 或类似工具的人
 
-This project packages those repetitive decisions into a workflow that is easier to inspect, reuse, and improve.
+## 它能做什么
 
-## What You Get
+- 搜索 SEEK 上的目标职位
+- 按规则过滤职位
+- 按岗位线路切换简历
+- 自动写入 cover letter
+- 回答常见 employer questions
+- 维护本地日志
+- 可选同步到 Notion
 
-- A reusable skill template for SEEK Quick Apply workflows
-- A documented rule set for PM and Data job tracks
-- A pattern for combining browser actions, local memory, and Notion logging
-- A reference project for people building personal automation with AI agents
+## 当前范围
 
-## Who This Is For
+目前公开版明确是 **SEEK-first**。
 
-- early-career or graduate job seekers who want to reduce repetitive application work
-- people experimenting with AI-assisted job search workflows
-- users of Claude Code, OpenAI-based agents, or similar browser-capable tools
-- builders interested in personal automation, agent workflows, or career operations
+这样做更可信，因为：
 
-## What This Is Not
+- 目前真正写过、试过、整理过的对象是 SEEK
+- 规则、页面处理方式和示例文档也都是围绕 SEEK 写的
+- 先把一个平台讲清楚，比一开始就宣传多平台支持更稳
 
-- Not a hidden black-box bot
-- Not a bypass for external ATS systems
-- Not a guarantee of platform compatibility over time
-- Not a substitute for truthful application materials or user judgment
+未来可以扩展到 LinkedIn 或其他平台，但现在更适合说“可扩展”，而不是“已经支持”。
 
-## Core Features
+## 使用前需要准备什么
 
-- Rule-based filtering instead of subjective scoring
-- Separate PM and Data tracks with resume routing
-- Quick Apply focused handling
-- External ATS detection and review-first routing
-- Cover letter template injection
-- Standard employer question handling
-- Local CSV and markdown logging
-- Duplicate-company protection
-- Optional Notion sync for application tracking
+每个用户至少需要准备并替换这些内容：
 
-## Safe Defaults
+- 姓名和联系方式
+- 签证与工作权利说明
+- 薪资预期
+- SEEK 账户里的简历名称
+- 目标职位关键词
+- 跳过规则
+- 本地日志路径
+- 可选的 Notion 数据库信息
 
-- Internal SEEK Quick Apply only for automatic submission
-- External ATS roles are routed to `Review First`
-- Citizenship, PR-only, and clearance-only roles are skipped
-- Key selection criteria roles are skipped
-- Ambiguous resume routing is not auto-submitted
+完整清单见 [docs/configuration.md](docs/configuration.md)。
 
-## Current Scope
+## 关键文件
 
-The current public version is intentionally SEEK-first.
+- [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md)
+  公开分享用的 Skill 模板
+- [docs/configuration.md](docs/configuration.md)
+  每个用户需要替换的配置项
+- [docs/notion-schema.md](docs/notion-schema.md)
+  可选的 Notion 字段说明
+- [docs/safety-and-limitations.md](docs/safety-and-limitations.md)
+  边界、风险和限制
+- [templates](templates)
+  cover letter 和问答模板
+- [examples](examples)
+  示例格式，方便照着改成自己的版本
 
-That is the right place to start:
-
-- it is the only platform this workflow has been designed and tested around
-- the rules, page handling, and examples are all written for SEEK
-- it is easier to explain one solid workflow than to overclaim multi-platform support
-
-The design can be adapted to other job platforms later, but that should be described as future extension, not current support.
-
-## Workflow Overview
-
-1. Search SEEK result pages with `quickapply=true`
-2. Extract jobs in batch from the results page
-3. Filter out excluded titles, duplicates, and blocked roles
-4. Read each job description with a single page script call
-5. Decide `skip`, `review_first`, or `auto_apply`
-6. Submit internal SEEK Quick Apply jobs only
-7. Log all processed jobs locally
-8. Sync processed jobs to Notion
-9. Write a daily summary
-
-## The Files That Matter
-
-- [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md): the reusable public skill template
-- [docs/configuration.md](docs/configuration.md): what each user must replace with their own details
-- [docs/notion-schema.md](docs/notion-schema.md): optional Notion field setup
-- [docs/safety-and-limitations.md](docs/safety-and-limitations.md): the guardrails and boundaries
-- [templates](templates): cover letter and answer-bank templates
-- [examples](examples): fake example data to show the expected format
-
-## Repository Structure
+## 仓库结构
 
 ```text
 daily-seek-job-applications/
 ├── README.md
-├── README.zh-CN.md
+├── README.en.md
 ├── LICENSE
 ├── .gitignore
 ├── CONTRIBUTING.md
@@ -126,108 +109,55 @@ daily-seek-job-applications/
     └── applications_log_example.csv
 ```
 
-## Configuration
+## 重要使用原则
 
-Before using this workflow, replace the placeholders with your own data and review the rules carefully.
+- 公开仓库只是模板，不是你最终直接运行的私人版本
+- 真正执行时，应该在本地私有副本里运行
+- 不要把你的真实个人信息、私有路径、令牌或敏感资料提交回公开仓库
+- 真正自动提交前，先做一次不提交的演练
 
-Typical values you will need to configure:
+## 常见问题 FAQ
 
-- Contact details
-- Visa and work rights wording
-- Salary expectations by track
-- Resume file names
-- Job title include and exclude keywords
-- Log file paths
-- Notion database ID
-- Duplicate-company window
+### 1. 我应该怎么开始？
 
-See [docs/configuration.md](docs/configuration.md) for the full setup checklist.
+先 clone 或下载这个仓库，做一份自己的私有副本，然后把模板里的个人信息、简历名称、问答模板和路径都换成你自己的，再交给 Claude Code 或类似工具在本地运行。
 
-## What Users Need To Provide
+### 2. 我可以直接把 GitHub 链接丢给 Agent 吗？
 
-Anyone adapting this workflow will need to fill in their own:
+不建议。公开仓库更适合作为模板。真正执行时，应该用你自己的本地私有副本，因为只有那里才应该包含你的真实资料和配置。
 
-- name and contact details
-- work rights and visa wording
-- salary expectations
-- resume names
-- target role keywords
-- skip rules and duplicate window
-- local log paths
-- optional Notion database details
+### 3. 没有 Notion 能不能用？
 
-They should also review all employer-question defaults and cover letter templates before submitting anything.
+可以。Notion 是可选的，主要作用是同步记录。没有 Notion 也可以只用本地日志。
 
-## How To Use This Repo
+### 4. 现在支持 LinkedIn 或其他平台吗？
 
-This README is intended to be the main getting-started guide for both the repository view and any future GitHub Pages version.
+目前不建议这样宣传。公开版现在是 SEEK-first。以后可以扩展，但当前说明、规则和模板都是按 SEEK 写的。
 
-The cleanest way to use this project is:
+### 5. 它会不会自动乱投？
 
-1. Clone or download this repository.
-2. Create your own private working copy.
-3. Replace the placeholders with your real details.
-4. Check that the resume names match what your SEEK account shows.
-5. Update the answer templates and cover letters so they are true for you.
-6. If you want Notion sync, set up the fields in [docs/notion-schema.md](docs/notion-schema.md).
-7. Open the local folder in Claude Code, OpenAI-based tooling, or another agent that can work with local files and browser flows.
-8. Dry-run the workflow before enabling any real submission.
+这个模板本身是按规则控制的，不是无脑海投。它会跳过一些明显不合适的职位，也会把复杂情况放进 `Review First`。但最终怎么配置、怎么运行，还是要由使用者自己负责。
 
-## What Each User Needs To Edit
+### 6. 如果我有问题，可以联系你吗？
 
-At minimum, each user should edit:
+可以。
 
-- personal details
-- visa and work-rights wording
-- salary expectations
-- resume names
-- role keywords
-- skip rules
-- local file paths
-- optional Notion database details
+- Email: [tche1230@gmail.com](mailto:tche1230@gmail.com)
+- X: [@Terry_XBT](https://x.com/Terry_XBT)
 
-## Use It Locally, Not Directly From the Public Repo
+如果是私密问题、较长问题，建议发 email。  
+如果是公开交流、轻量提问，建议发 X。
 
-The public repository is the template.
+## 安全和使用责任
 
-The actual run should happen from a local private copy that contains the user's own:
+这个仓库适合个人自动化实验和工作流设计参考。使用者需要自行负责：
 
-- profile details
-- answer bank
-- local paths
-- resume names
-- optional credentials or integrations
+- 遵守 SEEK 平台规则和当地法律
+- 确保提交的信息真实准确
+- 定期检查过滤规则是否还合理
+- 自己判断是否适合无人值守运行
 
-## Open Source Positioning
-
-The strongest way to present this project publicly is as an **AI workflow template for structured job search execution**, not as a blind mass-application bot.
-
-The public skill file in [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md) is intentionally templated. Personal details have been replaced with placeholders so the repository can be shared safely and adapted by others.
-
-## Safety and Responsible Use
-
-This repository is for personal workflow automation and experimentation. Anyone using it is responsible for:
-
-- obeying SEEK platform rules and local law
-- submitting truthful information
-- reviewing their own filtering logic
-- deciding whether unattended automation is appropriate
-
-The workflow is intentionally conservative:
-
-- It only auto-submits SEEK internal Quick Apply flows
-- It sends external ATS roles to review instead of forcing automation
-- It skips roles that require citizenship, permanent residency, or security clearance
-
-See [docs/safety-and-limitations.md](docs/safety-and-limitations.md) and [DISCLAIMER.md](DISCLAIMER.md).
-
-## Roadmap
-
-- Move profile data into a dedicated config file
-- Add multi-city and multi-track support
-- Improve duplicate detection across related company entities
-- Add optional approval mode before submission
-- Support more logging targets beyond Notion
+更多说明见 [docs/safety-and-limitations.md](docs/safety-and-limitations.md) 和 [DISCLAIMER.md](DISCLAIMER.md)。
 
 ## License
 
