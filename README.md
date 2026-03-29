@@ -1,5 +1,7 @@
 # daily-seek-job-applications
 
+English | [简体中文](README.zh-CN.md)
+
 A rule-based SEEK job application workflow template for AI agents such as Claude Code, OpenAI-based agents, or similar browser automation setups.
 
 This repository turns a personal SEEK application process into a reusable open-source template. It focuses on clear rules, controlled submission, local logging, and optional Notion sync instead of opaque "apply everywhere" behavior.
