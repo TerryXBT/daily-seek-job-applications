@@ -6,6 +6,8 @@ A rule-based SEEK job application workflow template for AI agents such as Claude
 
 This repository turns a personal SEEK application process into a reusable open-source template. It focuses on clear rules, controlled submission, local logging, and optional Notion sync instead of opaque "apply everywhere" behavior.
 
+The most practical framing is simple: this is a tool that can help early-career job seekers save time on repetitive application work.
+
 The core rule is simple:
 
 **If a role passes the filter tree, apply. If it requires too much manual work or leaves too much ambiguity, send it to review first.**
@@ -31,6 +33,7 @@ This project packages those repetitive decisions into a workflow that is easier 
 
 ## Who This Is For
 
+- early-career or graduate job seekers who want to reduce repetitive application work
 - people experimenting with AI-assisted job search workflows
 - users of Claude Code, OpenAI-based agents, or similar browser-capable tools
 - builders interested in personal automation, agent workflows, or career operations
@@ -62,6 +65,18 @@ This project packages those repetitive decisions into a workflow that is easier 
 - Key selection criteria roles are skipped
 - Ambiguous resume routing is not auto-submitted
 
+## Current Scope
+
+The current public version is intentionally SEEK-first.
+
+That is the right place to start:
+
+- it is the only platform this workflow has been designed and tested around
+- the rules, page handling, and examples are all written for SEEK
+- it is easier to explain one solid workflow than to overclaim multi-platform support
+
+The design can be adapted to other job platforms later, but that should be described as future extension, not current support.
+
 ## Workflow Overview
 
 1. Search SEEK result pages with `quickapply=true`
@@ -78,6 +93,7 @@ This project packages those repetitive decisions into a workflow that is easier 
 
 - [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md): the public reusable skill template
 - [docs/configuration.md](docs/configuration.md): what must be customized before use
+- [docs/usage.md](docs/usage.md): the simplest way for other users to adopt and run it
 - [docs/community-post.md](docs/community-post.md): post drafts for launch and sharing
 - [docs/github-publishing.md](docs/github-publishing.md): GitHub setup and publishing steps
 - [templates](templates): cover letter and answer-bank templates
@@ -100,6 +116,7 @@ daily-seek-job-applications/
 │   ├── configuration.md
 │   ├── notion-schema.md
 │   ├── examples.md
+│   ├── usage.md
 │   ├── community-post.md
 │   ├── github-publishing.md
 │   ├── launch-checklist.md
@@ -131,6 +148,21 @@ Typical values you will need to configure:
 
 See [docs/configuration.md](docs/configuration.md) for the full setup checklist.
 
+## What Users Need To Provide
+
+Anyone adapting this workflow will need to fill in their own:
+
+- name and contact details
+- work rights and visa wording
+- salary expectations
+- resume names
+- target role keywords
+- skip rules and duplicate window
+- local log paths
+- optional Notion database details
+
+They should also review all employer-question defaults and cover letter templates before submitting anything.
+
 ## Getting Started
 
 1. Read [docs/configuration.md](docs/configuration.md) and replace the placeholders with your own details in a private working copy.
@@ -138,6 +170,8 @@ See [docs/configuration.md](docs/configuration.md) for the full setup checklist.
 3. Update the answer bank and cover letter templates under [templates](templates).
 4. Dry-run the workflow before you enable any submission steps.
 5. Keep your real personal data and live credentials out of the public repository.
+
+See [docs/usage.md](docs/usage.md) for a practical explanation of how someone should use this repo with tools like Claude Code or similar agents.
 
 ## Open Source Positioning
 

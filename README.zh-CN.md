@@ -6,6 +6,8 @@
 
 这个仓库把一套个人使用的 SEEK 投递流程，整理成了一个可以公开分享、复用和改造的开源模板。它强调的是清晰规则、受控投递、本地记录，以及可选的 Notion 同步，而不是“见岗就投”的黑箱行为。
 
+更实际一点说，它首先是一个帮助应届生或早期求职者节省重复投递时间的工具。
+
 核心原则很简单：
 
 **能通过过滤规则的，就投。工作量过大、风险过高或判断不清的，就进入 Review First。**
@@ -31,6 +33,7 @@
 
 ## 适合谁
 
+- 想减少重复投递劳动的应届生和早期求职者
 - 想尝试 AI 辅助求职工作流的人
 - 正在使用 Claude Code、OpenAI Agent 或类似工具的人
 - 对个人自动化、Agent Workflow、Career Ops 感兴趣的人
@@ -62,6 +65,18 @@
 - 需要 Key Selection Criteria 的职位直接跳过
 - 无法确定该用哪份简历的职位不自动投
 
+## 当前范围
+
+目前公开版应该明确定位为：**先把 Seek 做扎实。**
+
+这是更稳妥的说法，因为：
+
+- 目前这套工作流真正写过、试过、整理过的对象是 SEEK
+- 规则、页面处理方式和示例文档也都是围绕 SEEK 写的
+- 先把一个平台讲清楚，比一开始就宣传“多平台支持”更可信
+
+从结构上看，这个项目未来是可以扩展到 LinkedIn 或其他平台的，但现阶段更适合把它描述成“可扩展”，而不是“已经支持”。
+
 ## 工作流概览
 
 1. 用 `quickapply=true` 搜索 SEEK 结果页
@@ -78,6 +93,7 @@
 
 - [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md)：公开分享用的 Skill 模板
 - [docs/configuration.md](docs/configuration.md)：使用前需要改哪些配置
+- [docs/usage.md](docs/usage.md)：别人最方便的使用方式说明
 - [docs/community-post.md](docs/community-post.md)：社区宣传帖草稿
 - [docs/github-publishing.md](docs/github-publishing.md)：发布到 GitHub 的步骤说明
 - [templates](templates)：cover letter 和问答模板
@@ -101,6 +117,7 @@ daily-seek-job-applications/
 │   ├── configuration.md
 │   ├── notion-schema.md
 │   ├── examples.md
+│   ├── usage.md
 │   ├── community-post.md
 │   ├── github-publishing.md
 │   ├── launch-checklist.md
@@ -132,6 +149,21 @@ daily-seek-job-applications/
 
 完整清单见 [docs/configuration.md](docs/configuration.md)。
 
+## 使用者需要准备什么
+
+如果别人想把这套东西改成自己的版本，至少要自己提供这些内容：
+
+- 姓名和联系方式
+- 签证与工作权利说明
+- 薪资预期
+- 简历名称
+- 目标职位关键词
+- 跳过规则和去重规则
+- 本地日志路径
+- 可选的 Notion 数据库信息
+
+另外，雇主问题默认回答和 cover letter 模板也一定要先改成自己的真实内容，不能直接照抄就投。
+
 ## 上手方式
 
 1. 先看 [docs/configuration.md](docs/configuration.md)，把模板替换成你自己的内容，最好在私有副本中完成。
@@ -139,6 +171,8 @@ daily-seek-job-applications/
 3. 按需要修改 [templates](templates) 里的问答模板和 cover letter 模板。
 4. 先做一次不提交的演练，再决定是否开启自动投递。
 5. 不要把你的真实个人信息、密钥和私有路径直接放进公开仓库。
+
+如果想知道别人最方便的使用方式，见 [docs/usage.md](docs/usage.md)。
 
 ## 开源定位建议
 
