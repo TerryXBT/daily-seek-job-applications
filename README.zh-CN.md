@@ -2,6 +2,8 @@
 
 [English](README.md) | 简体中文
 
+帮助应届生和早期求职者，用规则化 AI 工作流节省 SEEK 重复投递时间。
+
 这是一个面向 AI Agent 的 SEEK 求职自动化工作流模板，适用于 Claude Code、基于 OpenAI 的 Agent，或其他具备浏览器自动化能力的工具。
 
 这个仓库把一套个人使用的 SEEK 投递流程，整理成了一个可以公开分享、复用和改造的开源模板。它强调的是清晰规则、受控投递、本地记录，以及可选的 Notion 同步，而不是“见岗就投”的黑箱行为。
@@ -94,6 +96,7 @@
 - [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md)：公开分享用的 Skill 模板
 - [docs/configuration.md](docs/configuration.md)：使用前需要改哪些配置
 - [docs/usage.md](docs/usage.md)：别人最方便的使用方式说明
+- [docs/repo-metadata.md](docs/repo-metadata.md)：GitHub 仓库简介、topics 和发布文案
 - [docs/community-post.md](docs/community-post.md)：社区宣传帖草稿
 - [docs/github-publishing.md](docs/github-publishing.md)：发布到 GitHub 的步骤说明
 - [templates](templates)：cover letter 和问答模板
@@ -118,6 +121,7 @@ daily-seek-job-applications/
 │   ├── notion-schema.md
 │   ├── examples.md
 │   ├── usage.md
+│   ├── repo-metadata.md
 │   ├── community-post.md
 │   ├── github-publishing.md
 │   ├── launch-checklist.md
@@ -204,6 +208,7 @@ daily-seek-job-applications/
 如果你要发布或宣传这个项目，仓库里已经包含这些材料：
 
 - [docs/community-post.md](docs/community-post.md)：宣传帖草稿
+- [docs/repo-metadata.md](docs/repo-metadata.md)：GitHub 仓库简介和 topics
 - [docs/github-publishing.md](docs/github-publishing.md)：GitHub 发布步骤
 - [docs/launch-checklist.md](docs/launch-checklist.md)：公开前自检清单
 - [CHANGELOG.md](CHANGELOG.md)：首个版本说明

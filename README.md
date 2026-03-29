@@ -2,6 +2,8 @@
 
 English | [简体中文](README.zh-CN.md)
 
+Help early-career job seekers save time on repetitive SEEK applications with a rule-based AI workflow template.
+
 A rule-based SEEK job application workflow template for AI agents such as Claude Code, OpenAI-based agents, or similar browser automation setups.
 
 This repository turns a personal SEEK application process into a reusable open-source template. It focuses on clear rules, controlled submission, local logging, and optional Notion sync instead of opaque "apply everywhere" behavior.
@@ -94,6 +96,7 @@ The design can be adapted to other job platforms later, but that should be descr
 - [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md): the public reusable skill template
 - [docs/configuration.md](docs/configuration.md): what must be customized before use
 - [docs/usage.md](docs/usage.md): the simplest way for other users to adopt and run it
+- [docs/repo-metadata.md](docs/repo-metadata.md): ready-to-use GitHub description, topics, and launch copy
 - [docs/community-post.md](docs/community-post.md): post drafts for launch and sharing
 - [docs/github-publishing.md](docs/github-publishing.md): GitHub setup and publishing steps
 - [templates](templates): cover letter and answer-bank templates
@@ -117,6 +120,7 @@ daily-seek-job-applications/
 │   ├── notion-schema.md
 │   ├── examples.md
 │   ├── usage.md
+│   ├── repo-metadata.md
 │   ├── community-post.md
 │   ├── github-publishing.md
 │   ├── launch-checklist.md
@@ -201,6 +205,7 @@ See [docs/safety-and-limitations.md](docs/safety-and-limitations.md) and [DISCLA
 If you want to publish or promote this project, these docs are included:
 
 - [docs/community-post.md](docs/community-post.md) for launch-post drafts
+- [docs/repo-metadata.md](docs/repo-metadata.md) for GitHub description and topics
 - [docs/github-publishing.md](docs/github-publishing.md) for repo publishing steps
 - [docs/launch-checklist.md](docs/launch-checklist.md) for a final pre-publish pass
 - [CHANGELOG.md](CHANGELOG.md) for the first release summary
