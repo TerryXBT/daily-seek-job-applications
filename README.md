@@ -91,23 +91,21 @@ The design can be adapted to other job platforms later, but that should be descr
 8. Sync processed jobs to Notion
 9. Write a daily summary
 
-## Included in This Repo
+## The Files That Matter
 
-- [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md): the public reusable skill template
-- [docs/configuration.md](docs/configuration.md): what must be customized before use
-- [docs/usage.md](docs/usage.md): the simplest way for other users to adopt and run it
-- [docs/repo-metadata.md](docs/repo-metadata.md): ready-to-use GitHub description, topics, and launch copy
-- [docs/community-post.md](docs/community-post.md): post drafts for launch and sharing
-- [docs/github-publishing.md](docs/github-publishing.md): GitHub setup and publishing steps
+- [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md): the reusable public skill template
+- [docs/configuration.md](docs/configuration.md): what each user must replace with their own details
+- [docs/notion-schema.md](docs/notion-schema.md): optional Notion field setup
+- [docs/safety-and-limitations.md](docs/safety-and-limitations.md): the guardrails and boundaries
 - [templates](templates): cover letter and answer-bank templates
-- [examples](examples): example profile, daily report, and log output
+- [examples](examples): fake example data to show the expected format
 
 ## Repository Structure
 
 ```text
 daily-seek-job-applications/
 ├── README.md
-├── CHANGELOG.md
+├── README.zh-CN.md
 ├── LICENSE
 ├── .gitignore
 ├── CONTRIBUTING.md
@@ -115,15 +113,8 @@ daily-seek-job-applications/
 ├── skill/
 │   └── daily-seek-job-applications.md
 ├── docs/
-│   ├── architecture.md
 │   ├── configuration.md
 │   ├── notion-schema.md
-│   ├── examples.md
-│   ├── usage.md
-│   ├── repo-metadata.md
-│   ├── community-post.md
-│   ├── github-publishing.md
-│   ├── launch-checklist.md
 │   └── safety-and-limitations.md
 ├── templates/
 │   ├── cover_letter_pm.txt
@@ -167,15 +158,45 @@ Anyone adapting this workflow will need to fill in their own:
 
 They should also review all employer-question defaults and cover letter templates before submitting anything.
 
-## Getting Started
+## How To Use This Repo
 
-1. Read [docs/configuration.md](docs/configuration.md) and replace the placeholders with your own details in a private working copy.
-2. Review the public skill template in [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md).
-3. Update the answer bank and cover letter templates under [templates](templates).
-4. Dry-run the workflow before you enable any submission steps.
-5. Keep your real personal data and live credentials out of the public repository.
+This README is intended to be the main getting-started guide for both the repository view and any future GitHub Pages version.
 
-See [docs/usage.md](docs/usage.md) for a practical explanation of how someone should use this repo with tools like Claude Code or similar agents.
+The cleanest way to use this project is:
+
+1. Clone or download this repository.
+2. Create your own private working copy.
+3. Replace the placeholders with your real details.
+4. Check that the resume names match what your SEEK account shows.
+5. Update the answer templates and cover letters so they are true for you.
+6. If you want Notion sync, set up the fields in [docs/notion-schema.md](docs/notion-schema.md).
+7. Open the local folder in Claude Code, OpenAI-based tooling, or another agent that can work with local files and browser flows.
+8. Dry-run the workflow before enabling any real submission.
+
+## What Each User Needs To Edit
+
+At minimum, each user should edit:
+
+- personal details
+- visa and work-rights wording
+- salary expectations
+- resume names
+- role keywords
+- skip rules
+- local file paths
+- optional Notion database details
+
+## Use It Locally, Not Directly From the Public Repo
+
+The public repository is the template.
+
+The actual run should happen from a local private copy that contains the user's own:
+
+- profile details
+- answer bank
+- local paths
+- resume names
+- optional credentials or integrations
 
 ## Open Source Positioning
 
@@ -199,16 +220,6 @@ The workflow is intentionally conservative:
 - It skips roles that require citizenship, permanent residency, or security clearance
 
 See [docs/safety-and-limitations.md](docs/safety-and-limitations.md) and [DISCLAIMER.md](DISCLAIMER.md).
-
-## Open Source Launch Pack
-
-If you want to publish or promote this project, these docs are included:
-
-- [docs/community-post.md](docs/community-post.md) for launch-post drafts
-- [docs/repo-metadata.md](docs/repo-metadata.md) for GitHub description and topics
-- [docs/github-publishing.md](docs/github-publishing.md) for repo publishing steps
-- [docs/launch-checklist.md](docs/launch-checklist.md) for a final pre-publish pass
-- [CHANGELOG.md](CHANGELOG.md) for the first release summary
 
 ## Roadmap
 

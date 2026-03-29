@@ -91,16 +91,14 @@
 8. 把结果同步到 Notion
 9. 生成每日摘要
 
-## 仓库里包含什么
+## 关键文件
 
 - [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md)：公开分享用的 Skill 模板
-- [docs/configuration.md](docs/configuration.md)：使用前需要改哪些配置
-- [docs/usage.md](docs/usage.md)：别人最方便的使用方式说明
-- [docs/repo-metadata.md](docs/repo-metadata.md)：GitHub 仓库简介、topics 和发布文案
-- [docs/community-post.md](docs/community-post.md)：社区宣传帖草稿
-- [docs/github-publishing.md](docs/github-publishing.md)：发布到 GitHub 的步骤说明
+- [docs/configuration.md](docs/configuration.md)：每个用户需要替换的配置项
+- [docs/notion-schema.md](docs/notion-schema.md)：可选的 Notion 字段说明
+- [docs/safety-and-limitations.md](docs/safety-and-limitations.md)：边界、风险和限制
 - [templates](templates)：cover letter 和问答模板
-- [examples](examples)：示例资料、日报和日志样例
+- [examples](examples)：示例格式，方便照着改成自己的版本
 
 ## 仓库结构
 
@@ -108,7 +106,6 @@
 daily-seek-job-applications/
 ├── README.md
 ├── README.zh-CN.md
-├── CHANGELOG.md
 ├── LICENSE
 ├── .gitignore
 ├── CONTRIBUTING.md
@@ -116,15 +113,8 @@ daily-seek-job-applications/
 ├── skill/
 │   └── daily-seek-job-applications.md
 ├── docs/
-│   ├── architecture.md
 │   ├── configuration.md
 │   ├── notion-schema.md
-│   ├── examples.md
-│   ├── usage.md
-│   ├── repo-metadata.md
-│   ├── community-post.md
-│   ├── github-publishing.md
-│   ├── launch-checklist.md
 │   └── safety-and-limitations.md
 ├── templates/
 │   ├── cover_letter_pm.txt
@@ -168,15 +158,45 @@ daily-seek-job-applications/
 
 另外，雇主问题默认回答和 cover letter 模板也一定要先改成自己的真实内容，不能直接照抄就投。
 
-## 上手方式
+## 怎么使用这个仓库
 
-1. 先看 [docs/configuration.md](docs/configuration.md)，把模板替换成你自己的内容，最好在私有副本中完成。
-2. 阅读 [skill/daily-seek-job-applications.md](skill/daily-seek-job-applications.md)，理解公开版 Skill 是如何组织的。
-3. 按需要修改 [templates](templates) 里的问答模板和 cover letter 模板。
-4. 先做一次不提交的演练，再决定是否开启自动投递。
-5. 不要把你的真实个人信息、密钥和私有路径直接放进公开仓库。
+这份 README 本身就应该作为主要教程来用。以后如果你做 GitHub Pages，也可以直接沿用这套内容做首页。
 
-如果想知道别人最方便的使用方式，见 [docs/usage.md](docs/usage.md)。
+最简单、最稳妥的使用方式是：
+
+1. 先 clone 或下载这个仓库。
+2. 做一份自己的私有副本。
+3. 把占位符替换成你自己的真实信息。
+4. 确认 SEEK 里显示的简历名称和模板里写的一致。
+5. 把问答模板和 cover letter 改成适合你自己的版本。
+6. 如果要同步到 Notion，就按 [docs/notion-schema.md](docs/notion-schema.md) 配好字段。
+7. 再把这个本地目录交给 Claude Code、OpenAI Agent 或其他类似工具去运行。
+8. 真正自动提交前，先做一次不提交的演练。
+
+## 每个用户至少要改哪些内容
+
+至少需要自己改这些：
+
+- 个人信息
+- 签证和工作权利说明
+- 薪资预期
+- 简历名称
+- 目标岗位关键词
+- 跳过规则
+- 本地日志路径
+- 可选的 Notion 数据库信息
+
+## 应该在本地私有副本里使用，而不是直接对公开仓库动手
+
+公开仓库更适合作为模板。
+
+真正执行时，最好是在本地私有副本中运行，因为那里才应该包含用户自己的：
+
+- 个人资料
+- 问答模板
+- 本地路径
+- 简历名称
+- 可选的集成配置
 
 ## 开源定位建议
 
@@ -202,16 +222,6 @@ daily-seek-job-applications/
 - 公民、PR 和安全许可岗位直接跳过
 
 更多说明见 [docs/safety-and-limitations.md](docs/safety-and-limitations.md) 和 [DISCLAIMER.md](DISCLAIMER.md)。
-
-## 开源发布配套材料
-
-如果你要发布或宣传这个项目，仓库里已经包含这些材料：
-
-- [docs/community-post.md](docs/community-post.md)：宣传帖草稿
-- [docs/repo-metadata.md](docs/repo-metadata.md)：GitHub 仓库简介和 topics
-- [docs/github-publishing.md](docs/github-publishing.md)：GitHub 发布步骤
-- [docs/launch-checklist.md](docs/launch-checklist.md)：公开前自检清单
-- [CHANGELOG.md](CHANGELOG.md)：首个版本说明
 
 ## 后续可以继续完善的方向
 
