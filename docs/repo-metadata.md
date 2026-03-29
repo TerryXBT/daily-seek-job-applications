@@ -1,24 +1,24 @@
 # GitHub Repo Metadata
 
-This file gives you ready-to-use text for the GitHub repository page.
+Use this as the final recommended setup for the GitHub repository page.
 
-## Recommended Repository Description
+## Repository Name
 
-Option 1:
+`daily-seek-job-applications`
+
+## Description
 
 `A SEEK-first AI workflow template that helps early-career job seekers reduce repetitive application work.`
 
-Option 2:
+## About Blurb
 
-`A rule-based SEEK job application workflow template for Claude Code, OpenAI agents, and similar tools.`
+Use this wording in the repo About section, launch notes, or anywhere you need a short summary:
 
-Option 3:
+`An open-source SEEK-first workflow template for AI-assisted job applications, built to help early-career job seekers save time on repetitive application steps with clear rules, safer defaults, and local logging.`
 
-`An open-source AI workflow template for structured SEEK Quick Apply automation, local logging, and Notion sync.`
+## Topics
 
-## Recommended Topics
-
-Use a focused set instead of adding everything.
+Use these topics:
 
 - `seek`
 - `job-search`
@@ -29,35 +29,32 @@ Use a focused set instead of adding everything.
 - `career-ops`
 - `workflow-automation`
 
-Optional later:
+## Website Field
 
-- `browser-automation`
-- `career-automation`
-- `notion`
+Recommended for now:
 
-## Suggested Website Field
+- leave blank if you do not have a separate project page
 
-If you do not have a separate site, leave this blank at first.
+If you want to fill it later, use one of these:
 
-If you want one link, point it to:
+- the main repository URL
+- a launch post that explains the project clearly
 
-- the repository README
-- or a launch post that explains the project clearly
+## Positioning Rules
 
-## Suggested GitHub About Section Strategy
+Keep the public framing consistent:
 
-Use short, credible language:
-
-- say it is SEEK-first
-- say it is a workflow template
+- say it is `SEEK-first`
+- say it is a `workflow template`
 - say it helps reduce repetitive application work
+- say it is aimed at early-career job seekers
 
-Do not overclaim:
+Avoid these claims:
 
-- avoid saying it supports LinkedIn today unless you actually ship that
-- avoid saying it is fully autonomous across job boards
-- avoid hype words like "revolutionary" or "one-click job hunter"
+- do not say LinkedIn support exists today unless you actually add it
+- do not say it works across all job boards
+- do not present it as a black-box mass-application bot
 
-## Short Release Blurb
+## Short Release Line
 
-`Open-source SEEK-first workflow template for AI-assisted job applications. Built to help early-career job seekers save time on repetitive application steps with clear rules, safer defaults, and local logging.`
+`SEEK-first AI workflow template for structured job applications, designed to help early-career job seekers save time on repetitive application work.`
